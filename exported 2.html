@@ -1,0 +1,609 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>中考加油 | 博观云服务·宝得中学毕业生专属祝福</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background: linear-gradient(145deg, #fef9f0 0%, #eef2ff 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .bg-ornament {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            animation: floatBlob 18s infinite alternate ease-in-out;
+        }
+
+        .blob-1 {
+            width: 50vw;
+            height: 50vw;
+            background: #ffd6b0;
+            top: -20vh;
+            left: -20vw;
+            animation-duration: 22s;
+        }
+
+        .blob-2 {
+            width: 45vw;
+            height: 45vw;
+            background: #b6dcff;
+            bottom: -15vh;
+            right: -15vw;
+            animation-duration: 25s;
+            animation-delay: -5s;
+        }
+
+        .blob-3 {
+            width: 35vw;
+            height: 35vw;
+            background: #ffe0a3;
+            top: 40%;
+            left: 55%;
+            opacity: 0.35;
+            animation-duration: 20s;
+            animation-delay: -2s;
+        }
+
+        @keyframes floatBlob {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(3%, 4%) scale(1.08); }
+        }
+
+        .cloud {
+            position: fixed;
+            background: rgba(255,255,245,0.7);
+            backdrop-filter: blur(8px);
+            border-radius: 2000px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .cloud-1 {
+            width: 180px;
+            height: 80px;
+            top: 12%;
+            left: 5%;
+        }
+        .cloud-1:before, .cloud-1:after {
+            content: '';
+            position: absolute;
+            background: inherit;
+            border-radius: 50%;
+        }
+        .cloud-1:before {
+            width: 70px;
+            height: 70px;
+            top: -35px;
+            left: 20px;
+        }
+        .cloud-1:after {
+            width: 100px;
+            height: 100px;
+            top: -50px;
+            left: 70px;
+        }
+        .cloud-2 {
+            width: 220px;
+            height: 100px;
+            bottom: 8%;
+            right: 3%;
+            background: rgba(235,245,255,0.8);
+        }
+        .cloud-2:before, .cloud-2:after {
+            content: '';
+            position: absolute;
+            background: inherit;
+            border-radius: 50%;
+        }
+        .cloud-2:before {
+            width: 80px;
+            height: 80px;
+            top: -40px;
+            left: 20px;
+        }
+        .cloud-2:after {
+            width: 110px;
+            height: 110px;
+            top: -55px;
+            left: 80px;
+        }
+
+        .hero-card {
+            position: relative;
+            z-index: 10;
+            max-width: 880px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(12px);
+            border-radius: 3rem;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.12), 0 8px 20px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255,255,255,0.7);
+            padding: 2rem 2rem 2.8rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,245,210,0.8);
+        }
+
+        .hero-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 40px 60px rgba(0, 0, 0, 0.18);
+        }
+
+        .badge-group {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1.2rem;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .chip {
+            background: linear-gradient(135deg, #FFE5B4, #FFD89C);
+            padding: 0.4rem 1.2rem;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #A55D2A;
+            letter-spacing: 1px;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .chip i {
+            font-style: normal;
+            font-size: 1.1rem;
+        }
+
+        .school-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-align: center;
+            color: #2e405b;
+            letter-spacing: -0.3px;
+            margin-top: 0.5rem;
+        }
+        .school-name span {
+            background: linear-gradient(120deg, #C4682C, #E89352);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: 800;
+        }
+        .main-title {
+            text-align: center;
+            margin-top: 1rem;
+        }
+        .main-title h2 {
+            font-size: 3.7rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #D96C2B, #F8A35E, #F3CD81);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .sub-slogan {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #617b9e;
+            margin-top: 0.5rem;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .countdown-wrapper {
+            background: rgba(255,250,235,0.9);
+            border-radius: 2rem;
+            padding: 1.5rem 1rem;
+            margin: 2rem 0 1.5rem;
+            text-align: center;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.02), 0 8px 20px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255,225,170,0.7);
+        }
+        .countdown-label {
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
+            color: #b97f45;
+            margin-bottom: 12px;
+        }
+        .timer {
+            font-size: 3rem;
+            font-weight: 800;
+            font-family: monospace;
+            letter-spacing: 4px;
+            background: linear-gradient(145deg, #2c3e4e, #1c2c3a);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+            padding: 0 0.2rem;
+        }
+        .timer-unit {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #a5612e;
+            margin-left: 4px;
+        }
+        .encourage-text {
+            margin-top: 14px;
+            font-weight: 600;
+            background: #FFF3E0;
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            color: #c26e2c;
+        }
+
+        .bless-box {
+            background: #ffffffc9;
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 5px solid #F9B43A;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02);
+        }
+        .quote-text {
+            font-size: 1.3rem;
+            font-weight: 600;
+            font-style: italic;
+            color: #264653;
+            text-align: center;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+        .quote-author {
+            text-align: center;
+            font-weight: 500;
+            color: #9b6a3c;
+            font-size: 0.9rem;
+        }
+        .message-giant {
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: #2e3b44;
+            margin-top: 1rem;
+            font-weight: 500;
+            background: #FEF6E9;
+            padding: 1rem;
+            border-radius: 2rem;
+        }
+        .from-signature {
+            text-align: center;
+            margin-top: 1.8rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #bd7a3a;
+            border-top: 2px dashed #ffe3bb;
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .cloud-icon {
+            background: #e7f0ff;
+            padding: 0.2rem 0.6rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+
+        .tips-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 1.8rem 0 1rem;
+        }
+        .tip-item {
+            background: rgba(255,245,225,0.8);
+            backdrop-filter: blur(4px);
+            border-radius: 40px;
+            padding: 0.5rem 1.2rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: #b45f2b;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            border: 1px solid #ffdeae;
+        }
+        .tip-item:hover {
+            transform: scale(1.02);
+            background: #fff1e0;
+        }
+        .floating-emoji {
+            font-size: 1.8rem;
+            text-align: center;
+            margin-top: 0.8rem;
+            opacity: 0.7;
+            animation: gentleBounce 2s infinite;
+        }
+        @keyframes gentleBounce {
+            0%,100%{ transform: translateY(0px);}
+            50%{ transform: translateY(-5px);}
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #8f9bb3;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            padding-top: 1rem;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+            .hero-card {
+                padding: 1.5rem;
+            }
+            .main-title h2 {
+                font-size: 2.5rem;
+            }
+            .school-name {
+                font-size: 1.4rem;
+            }
+            .timer {
+                font-size: 2.2rem;
+                letter-spacing: 2px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .message-giant {
+                font-size: 0.95rem;
+            }
+            .cloud-1, .cloud-2 {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
+        }
+
+        .shine {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 30%, rgba(255,215,140,0.2) 0%, rgba(255,255,245,0) 70%);
+            pointer-events: none;
+            border-radius: 3rem;
+        }
+        button, a {
+            cursor: default;
+        }
+    </style>
+</head>
+<body>
+<div class="bg-ornament">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+</div>
+<div class="cloud cloud-1"></div>
+<div class="cloud cloud-2"></div>
+
+<div class="hero-card">
+    <div class="shine"></div>
+    <div class="badge-group">
+        <div class="chip"><i>☁️</i> 博观云服务 · 专属祝福</div>
+        <div class="chip"><i>🏫</i> 宝得中学 · 荣耀少年</div>
+    </div>
+
+    <div class="school-name">
+        🎓 宝得中学 <span>2026届毕业生</span> 🎓
+    </div>
+    <div class="main-title">
+        <h2>🌟 中考必胜 🌟</h2>
+        <div class="sub-slogan">执笔为剑 · 落笔生花</div>
+    </div>
+
+    <div class="countdown-wrapper">
+        <div class="countdown-label">⏳ 决胜时刻 倒计时 ⏳</div>
+        <div>
+            <span id="countdownDisplay" class="timer">--天--时</span>
+        </div>
+        <div id="dynamicPhrase" class="encourage-text">✨ 全力以赴，惊艳夏天 ✨</div>
+    </div>
+
+    <div class="bless-box">
+        <div class="quote-text">
+            “ 博观而约取，厚积而薄发 ”
+        </div>
+        <div class="quote-author">—— 致 宝得中学 追光少年</div>
+        <div class="message-giant">
+            📖 每一份努力都算数，每一盏夜读的灯都将化作考场的从容。<br>
+            ☁️ <strong>博观云服务</strong> 携最诚挚的心意，预祝宝得中学全体初三学子：<br>
+            🏆 金榜题名，圆梦中考！奔赴属于自己的星辰大海！🏆
+        </div>
+    </div>
+
+    <div class="tips-grid">
+        <div class="tip-item">📚 冷静审题</div>
+        <div class="tip-item">✍️ 规范作答</div>
+        <div class="tip-item">⏰ 合理分配时间</div>
+        <div class="tip-item">💪 相信自己的积累</div>
+        <div class="tip-item">❤️ 心态平稳 超常发挥</div>
+    </div>
+
+    <div class="from-signature">
+        <span>☁️ 博观云服务 · 全体成员 敬上 ☁️</span>
+        <span class="cloud-icon">智绘未来 · 云助英才</span>
+    </div>
+    <div class="floating-emoji">
+        🎯✨ 宝得少年，中考加油！✨🎯
+    </div>
+    <div class="footer-note">
+        🌟 长风破浪会有时，直挂云帆济沧海 🌟<br>
+        每一个拼搏的日夜，终将汇聚成六月的荣光
+    </div>
+</div>
+
+<script>
+    (function() {
+        // 中考时间：2026年6月21日上午9:00:00
+        const examDate = new Date(2026, 5, 21, 9, 0, 0); // 月份从0开始，5表示6月
+
+        const countdownEl = document.getElementById('countdownDisplay');
+        const phraseEl = document.getElementById('dynamicPhrase');
+
+        function getMotivationPhrase(daysLeft, hoursLeft) {
+            if (daysLeft < 0) {
+                return "🎉 中考已至！你已是王者，放手一搏 🎉";
+            } else if (daysLeft === 0 && hoursLeft <= 12 && hoursLeft >= 0) {
+                return "⚡ 最后的几小时！稳住心态，从容应考 ⚡";
+            } else if (daysLeft === 0) {
+                return "🔥 就是今天！宝得少年，一鸣惊人 🔥";
+            } else if (daysLeft <= 3) {
+                return "💥 最后冲刺阶段！稳住，我们能赢 💥";
+            } else if (daysLeft <= 7) {
+                return "📆 考前黄金周：回归基础，调整作息 ✨";
+            } else if (daysLeft <= 15) {
+                return "🍀 蓄势待发，厚积薄发，胜利在望 🍀";
+            } else {
+                return "🏃‍♂️ 每一天坚持，都是梦想的阶梯，加油！🏃‍♀️";
+            }
+        }
+
+        function updateCountdown() {
+            const now = new Date();
+            const diffMs = examDate - now;
+            
+            let daysLeft = 0, hoursLeft = 0, minutesLeft = 0;
+            let countdownText = '';
+            
+            if (diffMs <= 0) {
+                countdownText = '🎉 中考进行时 · 全力以赴 🎉';
+                phraseEl.innerHTML = '✨ 愿你们合上笔盖的那一刻，有着战士收刀入鞘般的骄傲 ✨';
+                countdownEl.innerHTML = countdownText;
+                return;
+            } 
+            
+            const totalSeconds = Math.floor(diffMs / 1000);
+            daysLeft = Math.floor(totalSeconds / 86400);
+            hoursLeft = Math.floor((totalSeconds % 86400) / 3600);
+            minutesLeft = Math.floor((totalSeconds % 3600) / 60);
+            
+            if (daysLeft > 0) {
+                countdownText = `${daysLeft}天 ${hoursLeft}小时`;
+            } else {
+                if (hoursLeft > 0) {
+                    countdownText = `${hoursLeft}小时 ${minutesLeft}分钟`;
+                } else {
+                    countdownText = `${minutesLeft}分钟`;
+                }
+            }
+            
+            const dynamicMsg = getMotivationPhrase(daysLeft, hoursLeft);
+            phraseEl.innerHTML = dynamicMsg;
+            
+            if (daysLeft === 0 && hoursLeft <= 12 && hoursLeft > 0) {
+                countdownEl.style.animation = 'gentleBounce 0.8s ease infinite';
+            } else {
+                countdownEl.style.animation = 'none';
+            }
+            countdownEl.innerHTML = countdownText;
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        const card = document.querySelector('.hero-card');
+        if(card) {
+            card.addEventListener('click', (e) => {
+                const ripple = document.createElement('div');
+                ripple.innerText = '⭐';
+                ripple.style.position = 'absolute';
+                ripple.style.left = e.clientX - (card.getBoundingClientRect().left + window.scrollX) + 'px';
+                ripple.style.top = e.clientY - (card.getBoundingClientRect().top + window.scrollY) + 'px';
+                ripple.style.fontSize = '1.8rem';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.opacity = '0.8';
+                ripple.style.transition = 'transform 0.6s ease-out, opacity 0.8s';
+                ripple.style.transform = 'translateY(0px) scale(1)';
+                ripple.style.zIndex = '999';
+                card.style.position = 'relative';
+                card.appendChild(ripple);
+                setTimeout(() => {
+                    ripple.style.transform = 'translateY(-40px) scale(1.5)';
+                    ripple.style.opacity = '0';
+                }, 10);
+                setTimeout(() => {
+                    if(ripple.parentNode) ripple.remove();
+                }, 800);
+            });
+        }
+        
+        document.addEventListener('mousemove', (e) => {
+            const clouds = document.querySelectorAll('.cloud');
+            const x = (e.clientX / window.innerWidth) * 10;
+            const y = (e.clientY / window.innerHeight) * 10;
+            clouds.forEach((cloud, idx) => {
+                if(cloud) {
+                    const moveX = idx === 0 ? -x : x;
+                    const moveY = idx === 0 ? -y : y;
+                    cloud.style.transform = `translate(${moveX * 0.3}px, ${moveY * 0.2}px)`;
+                }
+            });
+            const blobs = document.querySelectorAll('.blob');
+            blobs.forEach((blob, index) => {
+                if(blob) {
+                    const factor = index === 0 ? 0.5 : -0.3;
+                    blob.style.transform = `translate(${x * factor * 0.1}px, ${y * factor * 0.1}px) scale(1.02)`;
+                }
+            });
+        });
+        
+        const now = new Date();
+        const isExpired = now > examDate;
+        if(isExpired) {
+            phraseEl.innerHTML = '🎉 中考已经开启，但祝福永不落幕！博观云服务永远为你喝彩 🎉';
+            const countdownDiv = document.getElementById('countdownDisplay');
+            if(countdownDiv) countdownDiv.innerHTML = '🏁 中考决胜时刻 🏁';
+        }
+    })();
+</script>
+</body>
+</html>
+```
